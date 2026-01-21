@@ -13,20 +13,7 @@ const About = () => {
 
 In addition to teaching, I am a researcher at the Entrepôt, Représentation, Ingénierie des Connaissances (ERIC) Laboratory, where I am a member of the DMD Team.
             </p>
-            <div className="about-features">
-              <div className="feature">
-                <FaCode className="feature-icon" />
-                <span>Digital Innovation</span>
-              </div>
-              <div className="feature">
-                <FaLightbulb className="feature-icon" />
-                <span>Applied Research & Innovation</span>
-              </div>
-              <div className="feature">
-                <FaGraduationCap className="feature-icon" />
-                <span>Teaching & Academic Excellence</span>
-              </div>
-            </div>
+           
           </div>
           <div className="about-stats">
             <div className="stat">

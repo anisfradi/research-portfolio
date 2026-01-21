@@ -1,6 +1,6 @@
 import React from 'react';
-import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
-
+import { FaGithub, FaLinkedin, FaEnvelope ,FaResearchgate } from 'react-icons/fa';
+import { SiGooglescholar, SiOrcid } from "react-icons/si";
 const Hero = () => {
   return (
     <section className="hero">
@@ -24,23 +24,51 @@ const Hero = () => {
           
           {/* Contenu texte */}
           <div className="hero-text">
-            <h1>Anis Fradi</h1>
-            <h2>Associate Professor - Maître de conférences</h2>
-            <p>Passionate about developing innovative digital solutions by combining applied mathematics and machine learning</p>
-            <div className="hero-buttons">
-              <a href="#projects" className="btn">View My Work</a>
-              <a href="#contact" className="btn btn-outline">Get In Touch</a>
-            </div>
+   <h1>Anis Fradi</h1>
+  <h2>Associate Professor | Maître de conférences</h2>
+
+  <p>
+    Applied Statistics & Machine Learning · Bayesian Inference · Gaussian Processes · 
+    Shape Analysis · Signal Processing · Riemannian Manifolds · Monte Carlo Methods · 
+    Transfer Learning
+  </p>
+            
             <div className="social-links">
-              <a href="https://github.com/anisfradi" target="_blank" rel="noopener noreferrer">
-                <FaGithub />
-              </a>
-              <a href="https://www.linkedin.com/in/anis-fradi-9ab47a10b/" target="_blank" rel="noopener noreferrer">
-                <FaLinkedin />
-              </a>
-              <a href="mailto:anis.fradi@univ-lyon2.fr">
-                <FaEnvelope />
-              </a>
+               <a href="https://github.com/anisfradi" target="_blank" rel="noopener noreferrer" title="Guithub">
+    <FaGithub />
+  </a>
+
+  <a href="https://www.linkedin.com/in/anis-fradi-9ab47a10b/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+    <FaLinkedin />
+  </a>
+
+  
+  <a
+    href="https://scholar.google.com/citations?user=Xc5ENcUAAAAJ&hl=en"
+    target="_blank"
+    rel="noopener noreferrer"
+    title="Google Scholar"
+  >
+    <SiGooglescholar />
+  </a>
+
+  <a
+    href="https://orcid.org/0000-0002-4333-2318"
+    target="_blank"
+    rel="noopener noreferrer"
+    title="ORCID"
+  >
+    <SiOrcid />
+  </a>
+
+  <a
+    href="https://www.researchgate.net/profile/Anis-Fradi"
+    target="_blank"
+    rel="noopener noreferrer"
+    title="ResearchGate"
+  >
+    <FaResearchgate />
+  </a>
             </div>
           </div>
         </div>

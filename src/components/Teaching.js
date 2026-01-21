@@ -11,7 +11,7 @@ const skillCategories = [
     icon: <FaChalkboardTeacher />,
     skills: [
       { name: "Graphs" },
-      { name: "Digital Tools for Descriptive Statistics" }
+      { name: " Statistics" }
     ]
   },
   {
@@ -27,14 +27,16 @@ const skillCategories = [
     title: "BUT3",
     icon: <FaChalkboardTeacher />,
     skills: [
-      { name: "Optimization Methods for Decision Support" }
+      { name: "Optimization Methods for Decision Support" },
+      { name: "Advanced Statistical Modeling " }
     ]
   },
   {
     title: "L2",
     icon: <FaChalkboardTeacher />,
     skills: [
-      { name: "Analysis and Algebra" }
+      { name: "Analysis " },
+       { name: " Algebra" }
     ]
   },
   {
@@ -47,10 +49,11 @@ const skillCategories = [
     ]
   },
    {
-    title: "M3",
+    title: "M2",
     icon: <FaChalkboardTeacher />,
     skills: [
       { name: "Temporal Data Analysis" },
+       { name: "Manifolf Learning" },
      
     ]
   },

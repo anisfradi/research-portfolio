@@ -1,8 +1,8 @@
 import React from 'react';
 import { FaUsers, FaUserTie, FaHandsHelping, FaHeart } from 'react-icons/fa';
 
-const Leadership = () => {
-  const leaderships = [
+const Position = () => {
+  const positions = [
     {
       role: "Master’s Internship (M2)",
       organization: "Université Lumière Lyon 2",
@@ -10,37 +10,24 @@ const Leadership = () => {
       description: " Reduced Spectral Mixture Gaussian Modeling with Automatic Frequency Selection for Pathological Speech Analysis .",
       icon: <FaUserTie />
     },
-    // {
-    //   role: "Mentor",
-    //   organization: "Tunisian National Children's Organization",
-    //   period: "2019 – Present",
-    //   description: "Organized educational and creative workshops to foster teamwork among youth.",
-    //   icon: <FaUsers />
-    // },
-    // {
-    //   role: "Volunteer",
-    //   organization: "Tunisian Red Crescent",
-    //   period: "2018 – 2019",
-    //   description: "Participated in community service and humanitarian projects.",
-    //   icon: <FaHeart />
-    // }
+  
   ];
 
   return (
     <section id="position" className="section">
       <div className="container">
         <h2 className="section-title">Open Positions </h2>
-        <div className="leadership-grid">
-          {leaderships.map((item, index) => (
-            <div key={index} className="leadership-card slide-in-left">
-              <div className="leadership-icon">
+        <div className="position-grid">
+          {positions.map((item, index) => (
+            <div key={index} className="position-card slide-in-left">
+              <div className="position-icon">
                 {item.icon}
               </div>
-              <div className="leadership-content">
+              <div className="position-content">
                 <h3>{item.role}</h3>
-                <div className="leadership-org">{item.organization}</div>
-                <div className="leadership-period">{item.period}</div>
-                <p className="leadership-description">{item.description}</p>
+                <div className="position-org">{item.organization}</div>
+                <div className="position-period">{item.period}</div>
+                <p className="position-description">{item.description}</p>
               </div>
             </div>
           ))}
@@ -51,7 +38,7 @@ const Leadership = () => {
       </div>
 
       <style jsx>{`
-        .leadership-grid {
+        .position-grid {
           display: grid;
           grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
           gap: 2rem;
@@ -59,7 +46,7 @@ const Leadership = () => {
           margin: 0 auto;
         }
 
-        .leadership-card {
+        .position-card {
           background: var(--card-bg);
           padding: 2rem;
           border-radius: 15px;
@@ -71,35 +58,35 @@ const Leadership = () => {
           transform: translateX(-50px);
         }
 
-        .leadership-card.visible {
+        .position-card.visible {
           opacity: 1;
           transform: translateX(0);
         }
 
-        .leadership-card:hover {
+        .position-card:hover {
           transform: translateY(-5px) translateX(0);
           box-shadow: 0 10px 30px var(--shadow);
         }
 
-        .leadership-icon {
+        .position-icon {
           color: var(--secondary);
           font-size: 2rem;
           flex-shrink: 0;
         }
 
-        .leadership-content h3 {
+        .position-content h3 {
           color: var(--primary);
           margin-bottom: 0.5rem;
           font-size: 1.3rem;
         }
 
-        .leadership-org {
+        .position-org {
           color: var(--secondary);
           font-weight: 600;
           margin-bottom: 0.5rem;
         }
 
-        .leadership-period {
+        .position-period {
           color: var(--text-light);
           font-size: 0.9rem;
           margin-bottom: 1rem;
@@ -108,17 +95,17 @@ const Leadership = () => {
           gap: 0.5rem;
         }
 
-        .leadership-description {
+        .position-description {
           line-height: 1.6;
           color: var(--text);
         }
 
         @media (max-width: 768px) {
-          .leadership-grid {
+          .position-grid {
             grid-template-columns: 1fr;
           }
-          
-          .leadership-card {
+
+          .position-card {
             flex-direction: column;
             text-align: center;
           }
@@ -128,4 +115,4 @@ const Leadership = () => {
   );
 };
 
-export default Leadership;
+export default Position;

@@ -15,13 +15,13 @@ const Header = () => {
         </div>
         <div className="nav-right">
           <ul className="nav-links">
-            <li><a href="#about">About</a></li>
+            <li><a href="#about">About Me</a></li>
             <li><a href="#experiencee">Experience</a></li>
-             <li><a href="#research">Research Interests</a></li>
-            <li><a href="#projects">Projects</a></li>
+             <li><a href="#research-projects">Research </a></li>
+        
           
             <li><a href="#teaching">Teaching</a></li>
-            <li><a href="#position">Open positions</a></li>
+            <li><a href="#position">Open Positions</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
          

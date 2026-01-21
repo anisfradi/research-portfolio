@@ -6,14 +6,15 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import About from './components/About';
 import Experiencee from './components/Experiencee';
-// import Experience from './components/Experience';
-import Projects from './components/Projects';
 
-import Leadership from './components/Leadership';
+import ResearchPublications from './components/ResearchPublications';
+
+
+import Leadership from './components/Position';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Teaching from './components/Teaching';
-import ResearchInterests from './components/ResearchInterests';
+
 function App() {
   useEffect(() => {
     // Animation au scroll
@@ -47,9 +48,7 @@ function App() {
         <Hero />
         <About />
         <Experiencee />
-         < ResearchInterests/>
-        {/* <Experience /> */}
-        <Projects />
+        <ResearchPublications />
        
         <Teaching />
         <Leadership />

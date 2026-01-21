@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaLinkedin, FaGithub, FaPaperclip } from 'react-icons/fa';
-
+import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaLinkedin, FaGithub, FaPaperclip ,FaResearchgate} from 'react-icons/fa';
+import { SiGooglescholar, SiOrcid } from "react-icons/si";
 const Contact = () => {
   const [formData, setFormData] = useState({
     name: '',
@@ -28,7 +28,7 @@ const Contact = () => {
   return (
     <section id="contact" className="section">
       <div className="container">
-        <h2 className="section-title">Get In Touch</h2>
+        <h2 className="section-title">Contact</h2>
         <div className="contact-content">
           <div className="contact-info slide-in-left">
             <h3>Let's talk about everything!</h3>
@@ -36,32 +36,39 @@ const Contact = () => {
             
             <div className="contact-items">
               <div className="contact-item">
-                <FaEnvelope className="contact-icon" />
-                <div>
-                  <h4>Email</h4>
-                  <a href="mailto:anis.fradi@univ-lyon2.fr">
-                    anis.fradi@univ-lyon2.fr
-                  </a>
-                </div>
-              </div>
+  <FaEnvelope className="contact-icon" />
+  <div>
+    <h4>Email</h4>
+    <a href="mailto:anis.fradi@univ-lyon2.fr">
+      Click here to Email me
+    </a>
+  </div>
+</div>
               
               
               <div className="contact-item">
                 <FaMapMarkerAlt className="contact-icon" />
                 <div>
-                  <h4>France</h4>
-                  <span>Lyon, France</span>
+                  <h4>Office</h4>
+                  <span>Campus Porte des Alpes, 5 Av. Pierre Mendès France, 69500 Bron </span>
                 </div>
               </div>
             </div>
 
             <div className="social-contact">
-              <a href="https://www.linkedin.com/in/anis-fradi-9ab47a10b/" target="_blank" rel="noopener noreferrer">
-                <FaLinkedin />
-              </a>
-              <a href="https://github.com/anisfradi" target="_blank" rel="noopener noreferrer">
-                <FaGithub />
-              </a>
+               <a href="https://github.com/anisfradi" target="_blank" rel="noopener noreferrer">
+                  <FaGithub />
+                </a>
+              
+                <a href="https://www.linkedin.com/in/anis-fradi-9ab47a10b/" target="_blank" rel="noopener noreferrer">
+                  <FaLinkedin />
+                </a>
+              
+                <a href="mailto:anis.fradi@univ-lyon2.fr">
+                  <FaEnvelope />
+                </a>
+              
+               
             </div>
 
           
