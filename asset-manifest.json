@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/research-portfolio/static/css/main.c13d9c4d.css",
+    "main.js": "/research-portfolio/static/js/main.887cee11.js",
+    "index.html": "/research-portfolio/index.html",
+    "main.c13d9c4d.css.map": "/research-portfolio/static/css/main.c13d9c4d.css.map",
+    "main.887cee11.js.map": "/research-portfolio/static/js/main.887cee11.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c13d9c4d.css",
+    "static/js/main.887cee11.js"
+  ]
+}
